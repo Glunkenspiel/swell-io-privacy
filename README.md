@@ -1,32 +1,31 @@
 # Privacy Policy for Swell I/O
 
-**Effective Date:** November 28, 2026  
+**Effective Date:** December 1, 2026  
 **Developer:** Glunkenspiel  
 **Application:** Swell I/O (`com.glunkenspiel.swellio`) for Android Phone, Tablet, Wear OS, and Android TV  
 **Live Policy URL:** [https://glunkenspiel.github.io/swell-io-privacy/](https://glunkenspiel.github.io/swell-io-privacy/)
 
 ## Summary
 
-**Swell I/O does not collect, store, transmit, or share any personal data, usage analytics, or device identifiers.** The application operates 100% offline on your device.
+**Swell I/O does not collect, store, or sell any personal data.** All guided breathing audio synthesis, visuals, and haptics are generated locally in real time on your device.
 
 ## Information Collection and Use
 
-- **No Personal Data:** Swell I/O requires no account registration, login, email address, name, or contact details.
-- **No Network Access:** Swell I/O does not request the Android `INTERNET` permission and makes zero network connections. All audio synthesis, visual rendering, and haptic feedback are generated locally in real time on your device.
-- **No Analytics, Advertising, or Third-Party SDKs:** Swell I/O contains no advertising networks, crash-reporting servers, telemetry trackers, or third-party data-processing SDKs.
-- **Local Preferences Only:** Your chosen breathing pattern, pace, haptic strength, and visual preferences are saved solely on your device using standard Android `SharedPreferences` and are never transmitted off your device. Uninstalling the app or tapping **Reset defaults** in Settings deletes these local preferences immediately.
+- **No Account or Personal Information:** Swell I/O requires no account registration, login, email address, name, or contact details.
+- **No Advertising or Analytics Trackers:** Swell I/O contains zero advertising networks, marketing SDKs, or behavioral analytics trackers.
+- **Local Preferences Only:** Your chosen breathing pattern, pace, haptic strength, and visual preferences are saved solely on your device using standard Android `SharedPreferences`. Tapping **Reset defaults** in Settings or uninstalling the app deletes these local preferences immediately.
+- **Optional Google Cast Audio (Local Wi‑Fi):** On Android phones and tablets, Swell I/O includes optional **Google Cast** support (`com.google.android.gms:play-services-cast-framework`) so you can stream live synthesized breathing soundscapes over your local Wi‑Fi network to Chromecast, Google Nest, or Cast-enabled speakers and TVs. Network access (`INTERNET`, `ACCESS_NETWORK_STATE`, `ACCESS_WIFI_STATE`) is used strictly to discover Cast receivers on your local network and stream live audio from your device to your chosen speaker. When using Google Cast, Google Play Services on your device operates under the [Google Privacy Policy](https://policies.google.com/privacy).
 
 ## Device Permissions
 
-Swell I/O requests only the minimum system permissions required to run guided breathing sessions locally:
-
-- **Foreground Service & Media Playback (`FOREGROUND_SERVICE`, `FOREGROUND_SERVICE_MEDIA_PLAYBACK`, `WAKE_LOCK`):** Allows real-time guided breathing soundscapes and your sleep timer to continue playing smoothly when you lock your screen or rest with your eyes closed.
-- **Notifications (`POST_NOTIFICATIONS`):** Displays standard Android media playback controls (Pause, Resume, Next soundscape) on your lock screen and notification shade while a breathing session is active.
+- **Foreground Service & Media Playback (`FOREGROUND_SERVICE`, `FOREGROUND_SERVICE_MEDIA_PLAYBACK`, `WAKE_LOCK`):** Keeps real-time guided breathing soundscapes, Google Cast sessions, and your sleep timer running smoothly when you lock your screen or rest with your eyes closed.
+- **Local Network & Wi‑Fi (`INTERNET`, `ACCESS_NETWORK_STATE`, `ACCESS_WIFI_STATE` — Phone/Tablet build only):** Used solely for optional local-network Google Cast device discovery and live audio streaming.
+- **Notifications (`POST_NOTIFICATIONS`):** Displays standard Android media playback controls (Pause, Resume, Next soundscape) while a breathing session is active.
 - **Vibration (`VIBRATE`):** Drives optional somatic vibration swells and gentle pulses synchronized to your breathing rhythm.
 
 ## Children's Privacy
 
-Because Swell I/O collects no personal or device information from any user, no data is collected from children of any age.
+Swell I/O does not knowingly collect any personal information from children or users of any age.
 
 ## Contact
 
